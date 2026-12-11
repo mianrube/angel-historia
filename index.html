@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exámenes de Historia · Egipto y Mesopotamia</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 4 30 28H2z' fill='%23c9892b'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Exámenes de Historia</h1>
+    <p>Egipto y Mesopotamia</p>
+  </header>
+
+  <main>
+    <section id="inicio">
+      <form id="configuracion" class="tarjeta">
+        <h2>Prepara tu examen</h2>
+        <fieldset>
+          <legend>Temas</legend>
+          <div id="opciones-temas" class="casillas"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Tipos de ejercicio</legend>
+          <div id="opciones-tipos" class="casillas"></div>
+        </fieldset>
+        <label class="campo">Número de ejercicios
+          <select id="cantidad">
+            <option value="8">8 (rápido)</option>
+            <option value="15" selected>15 (normal)</option>
+            <option value="25">25 (largo)</option>
+            <option value="999">Todos</option>
+          </select>
+        </label>
+        <label class="casilla"><input type="checkbox" id="banco"> Mostrar banco de palabras en los ejercicios de rellenar</label>
+        <p id="aviso" class="aviso" role="alert" hidden></p>
+        <button type="submit" class="boton principal">Generar examen</button>
+      </form>
+    </section>
+
+    <section id="examen" hidden>
+      <div class="marcador">
+        <span id="progreso"></span>
+        <div class="barra"><div id="barra-relleno"></div></div>
+        <button type="button" class="boton" id="salir">Salir</button>
+      </div>
+      <div id="ejercicios"></div>
+      <div id="resultado" class="tarjeta" hidden></div>
+    </section>
+  </main>
+
+  <noscript><p class="tarjeta">Necesitas activar JavaScript para hacer los exámenes.</p></noscript>
+  <script src="js/preguntas.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
